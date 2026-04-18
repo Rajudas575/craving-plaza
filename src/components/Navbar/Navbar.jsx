@@ -1,5 +1,5 @@
 import { FaCartShopping } from "react-icons/fa6";
-import Logo from "../../assets/cravingplaza-logo.png";
+import Logo from "../../assets/website/footer-logo.png";
 import ThemeToggle from "../ThemToggle";
 
 const Navbar = ({ dark, setDark }) => {
@@ -11,7 +11,7 @@ const Navbar = ({ dark, setDark }) => {
             <a
               href="#"
               className="flex items-center gap-2 text-2xl sm:text-3xl">
-              <img className="w-40" src={Logo} alt="cravingPlaza" />
+              <img className="w-35 lg:pl-10" src={Logo} alt="cravingPlaza" />
             </a>
           </div>
           <div className="flex items-center gap-4">
