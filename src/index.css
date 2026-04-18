@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme {
+  --dark-mode: class;
+  --container-padding: 1rem;
+  --container-padding-sm: 3rem;
+  --color-primary: #f8e91b;
+  --color-secondary: #f8d71b;
+}
+
+/* Light theme */
+:root {
+  --color-background: #ffffff;
+  --color-text: #111827;
+  --color-primary: #f8e91b;
+  --color-secondary: #f8d71b;
+}
+
+/* Dark theme */
+.dark {
+  --color-background: #111827;
+  --color-text: #f9fafb;
+  --color-primary: #f8d71b;
+}
+
+html {
+  transition:
+    background-color 0.3s,
+    color 0.3s;
+}
+
+@layer utilities {
+  .bg-background {
+    background-color: var(--color-background);
+  }
+
+  .text-text {
+    color: var(--color-text);
+  }
+
+  .bg-primary {
+    background-color: var(--color-primary);
+  }
+
+  .text-primary {
+    color: var(--color-primary);
+  }
+
+  .hover\:text-primary:hover {
+    color: var(--color-primary);
+  }
+}
